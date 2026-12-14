@@ -1,0 +1,6 @@
+{
+  "name": "Caesar Luau",
+  "description": "Interactive Roblox Luau Caesar cipher script generator, live encryption tester, and shift key analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
